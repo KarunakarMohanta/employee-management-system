@@ -6,3 +6,8 @@ bin/
 .settings/
 .project
 .classpath
+.metadata/
+**/node_modules/
+**/target/
+**/bin/
+*.log
