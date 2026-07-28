@@ -1,31 +1,32 @@
-# Employee Management System
+# 🚀 Employee Management System
 
-A modern Full Stack Employee Management System built with **Angular**, **Spring Boot**, and **PostgreSQL**. The application allows users to securely manage employee records with a responsive interface and RESTful backend APIs.
-
----
-
-## Features
-
-- Employee Registration
-- Employee Login
-- Add Employee
-- Update Employee Details
-- Delete Employee
-- View Employee List
-- Employee Profile
-- Dashboard
-- Analytics Page
-- Responsive UI
-- REST API Integration
-- PostgreSQL Database
-- Spring Boot Backend
-- Angular Frontend
+A modern Full Stack Employee Management System developed using **Angular**, **Spring Boot**, and **PostgreSQL**. This application allows administrators to manage employee records efficiently through a responsive web interface and secure REST APIs.
 
 ---
 
-## Tech Stack
+## 📌 Features
+
+- 🔐 User Registration & Login
+- 👨‍💼 Employee Management
+- ➕ Add Employee
+- ✏️ Update Employee Details
+- ❌ Delete Employee
+- 📋 View Employee List
+- 👤 Employee Profile
+- 📊 Dashboard
+- 📈 Analytics
+- 📱 Responsive Design
+- 🌐 RESTful APIs
+- 🗄 PostgreSQL Database
+- ⚡ Spring Boot Backend
+- 🎨 Angular Frontend
+
+---
+
+## 🛠 Tech Stack
 
 ### Frontend
+
 - Angular 20+
 - TypeScript
 - HTML5
@@ -33,59 +34,84 @@ A modern Full Stack Employee Management System built with **Angular**, **Spring 
 - Bootstrap
 
 ### Backend
+
 - Spring Boot
 - Spring MVC
 - Spring Data JPA
 - Maven
+- Java
 
 ### Database
+
 - PostgreSQL
 
 ### Tools
-- Eclipse IDE
+
 - VS Code
+- Eclipse IDE
 - Postman
 - Git
 - GitHub
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
-```
-Employee-Management-System
+```text
+employee-management-system
 │
-├── frontend
+├── EMS-Frontend
 │   ├── src
-│   ├── app
-│   ├── assets
-│   └── angular.json
+│   ├── public
+│   ├── angular.json
+│   ├── package.json
+│   └── ...
 │
-├── backend
-│   ├── controller
-│   ├── model
-│   ├── repository
-│   ├── service
-│   ├── resources
-│   └── pom.xml
+├── EMS-Backend
+│   └── backend
+│       ├── src
+│       ├── pom.xml
+│       └── ...
+│
+├── Screenshots
+│   ├── Login_page.png
+│   ├── Register_page.png
+│   ├── Home_page(1).png
+│   ├── Home_page(2).png
+│   ├── Addemployee_page.png
+│   ├── UpdateEmployee_page.png
+│   ├── SuperadminDashboard_page.png
+│   └── viewEmployee_oage.png
 │
 └── README.md
 ```
 
 ---
 
-## Backend Setup
+# ⚙️ Installation
 
-Clone the repository
+## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/KarunakarMohanta/employee-management-system/tree/main/EMS-Frontend
+git clone https://github.com/KarunakarMohanta/employee-management-system.git
+
+cd employee-management-system
 ```
 
-Go to backend
+---
+
+## 2️⃣ Backend Setup
+
+Go to backend folder
 
 ```bash
-cd backend
+cd EMS-Backend/backend
+```
+
+Install dependencies
+
+```bash
+mvn clean install
 ```
 
 Run Spring Boot
@@ -94,7 +120,7 @@ Run Spring Boot
 mvn spring-boot:run
 ```
 
-Backend runs on
+Backend URL
 
 ```
 http://localhost:8080
@@ -102,15 +128,15 @@ http://localhost:8080
 
 ---
 
-## Frontend Setup
+## 3️⃣ Frontend Setup
 
-Go to frontend
+Open another terminal
 
 ```bash
-cd frontend
+cd EMS-Frontend
 ```
 
-Install dependencies
+Install packages
 
 ```bash
 npm install
@@ -122,7 +148,7 @@ Run Angular
 ng serve
 ```
 
-Frontend runs on
+Frontend URL
 
 ```
 http://localhost:4200
@@ -130,9 +156,9 @@ http://localhost:4200
 
 ---
 
-## PostgreSQL Configuration
+# 🗄 PostgreSQL Configuration
 
-Update your `application.properties`
+Update your **application.properties**
 
 ```properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/employeedb
@@ -146,7 +172,7 @@ spring.jpa.properties.hibernate.format_sql=true
 
 ---
 
-## REST API Endpoints
+# 📡 REST API
 
 | Method | Endpoint | Description |
 |---------|----------|-------------|
@@ -158,58 +184,124 @@ spring.jpa.properties.hibernate.format_sql=true
 
 ---
 
-## Screenshots
+# 📸 Screenshots
 
-### Login
+## 🔐 Login Page
 
-(Add Screenshot)
-
-### Register
-
-(Add Screenshot)
-
-### Dashboard
-
-(Add Screenshot)
-
-### Employee List
-
-(Add Screenshot)
-
-### Analytics
-
-(Add Screenshot)
+![Login](Screenshots/Login_page.png)
 
 ---
 
-## Future Improvements
+## 📝 Register Page
 
-- JWT Authentication
+![Register](Screenshots/Register_page.png)
+
+---
+
+## 🏠 Home Page
+
+![Home](Screenshots/Home_page(1).png)
+
+---
+
+## 📊 Dashboard
+
+![Dashboard](Screenshots/SuperadminDashboard_page.png)
+
+---
+
+## ➕ Add Employee
+
+![Add Employee](Screenshots/Addemployee_page.png)
+
+---
+
+## ✏️ Update Employee
+
+![Update Employee](Screenshots/UpdateEmployee_page.png)
+
+---
+
+## 📋 Employee List
+
+![Employee List](Screenshots/viewEmployee_oage.png)
+
+---
+
+# 🚀 Future Improvements
+
 - Role Based Access
 - Email Verification
 - Forgot Password
-- File Upload
-- Export Employee Data (PDF/Excel)
-- Search & Filter
+- Search Employee
 - Pagination
+- Export PDF
+- Export Excel
+- Upload Employee Photo
 - Dark Mode
+- Docker Deployment
+- CI/CD Pipeline
 
 ---
 
-## Author
+# 🤝 Contributing
 
-**Karunakar Mohanta**
+Contributions are welcome!
 
-B.Tech Computer Science Engineering
+1. Fork this repository
 
-LinkedIn:
-https://www.linkedin.com/in/karunakar-mohanta-b74bb2375/
+2. Create your feature branch
 
-GitHub:
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+# 👨‍💻 Author
+
+## Karunakar Mohanta
+
+🎓 B.Tech Computer Science Engineering
+
+💻 Aspiring Software Engineer
+
+### GitHub
+
 https://github.com/KarunakarMohanta
 
+### LinkedIn
+
+https://www.linkedin.com/in/karunakar-mohanta-b74bb2375/
+
 ---
 
-## License
+# ⭐ Support
 
-This project is developed for learning and portfolio purposes.
+If you like this project,
+
+⭐ Star this repository.
+
+🍴 Fork it.
+
+📢 Share it with others.
+
+---
+
+# 📄 License
+
+This project is created for educational and portfolio purposes.

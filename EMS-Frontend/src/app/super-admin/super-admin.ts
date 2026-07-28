@@ -33,23 +33,23 @@ export class SuperAdmin implements OnInit {
   ) {}
 
   ngOnInit() {
-    console.log('🔵 Super Admin Component Initialized');
+    console.log(' Super Admin Component Initialized');
     this.loadEmployees();
     
     window.addEventListener('storage', () => {
-      console.log('🔄 Storage changed');
+      console.log(' Storage changed');
       this.loadEmployees();
     });
     
     this.router.events.subscribe((event) => {
       if (event instanceof NavigationEnd && this.router.url === '/super-admin') {
-        console.log('🔄 Navigated back to Super Admin');
+        console.log(' Navigated back to Super Admin');
         this.loadEmployees();
       }
     });
     
     window.addEventListener('focus', () => {
-      console.log('🔄 Page focused');
+      console.log(' Page focused');
       this.loadEmployees();
     });
   }
@@ -64,7 +64,7 @@ export class SuperAdmin implements OnInit {
     this.http.get<any>('http://localhost:8080/api/employees')
       .subscribe({
         next: (response) => {
-          console.log('✅ Full response:', response);
+          console.log(' Full response:', response);
           
           if(response.success && response.data) {
           this.employees = response.data.map((emp:any) => ({
@@ -83,17 +83,17 @@ export class SuperAdmin implements OnInit {
           // FORCE CHANGE DETECTION - This will update the table
           this.cdr.detectChanges();
           
-          console.log('✅ Mapped employees:', this.employees.length);
+          console.log(' Mapped employees:', this.employees.length);
         }
         else {
-          console.error('❌Api Error:', response.errors);
+          console.error('Api Error:', response.errors);
           this.showNotificationMessage('Failed to load employees.', 'error');
           this.employees = [];
           this.allEmployees = [];
         }
       },
         error: (err) => {
-          console.error('❌ Error loading employees:', err);
+          console.error(' Error loading employees:', err);
           this.showNotificationMessage('Failed to load employees.', 'error');
           this.employees = [];
           this.allEmployees = [];
@@ -131,7 +131,7 @@ export class SuperAdmin implements OnInit {
   }
 
   editEmployee(id: number) {
-    console.log('✏️ Edit button clicked for ID:', id);
+    console.log(' Edit button clicked for ID:', id);
     this.router.navigate(['/edit-employee', id]);
   }
 
@@ -183,7 +183,7 @@ export class SuperAdmin implements OnInit {
   }
 
   deleteEmployee(id: number, name: string) {
-    const confirmDelete = confirm(`⚠️ Are you sure you want to delete ${name}?`);
+    const confirmDelete = confirm(`Are you sure you want to delete ${name}?`);
     
     if (confirmDelete) {
       this.http.delete(`http://localhost:8080/api/employees/${id}`)
@@ -205,7 +205,7 @@ export class SuperAdmin implements OnInit {
   }
 
   refreshData() {
-    console.log('🔄 Manual refresh clicked');
+    console.log(' Manual refresh clicked');
     this.loadEmployees();
     this.searchTerm = '';
     this.showNotificationMessage('Data refreshed successfully!', 'success');
