@@ -186,21 +186,20 @@ spring.jpa.properties.hibernate.format_sql=true
 
 # 📸 Screenshots
 
-## 🔐 Login Page
-
-![Login](Screenshots/Login_page.png)
-
----
-
-## 📝 Register Page
-
-![Register](Screenshots/Register_page.png)
-
----
+##---
 
 ## 🏠 Home Page
 
 ![Home](Screenshots/Home_page(1).png)
+![Home](Screenshots/Home_page(2).png)
+
+---## 📝 Register Page
+
+![Register](Screenshots/Register_page.png) 
+
+## 🔐 Login Page
+
+![Login](Screenshots/Login_page.png)
 
 ---
 
