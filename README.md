@@ -193,7 +193,8 @@ spring.jpa.properties.hibernate.format_sql=true
 ![Home](Screenshots/Home_page(1).png)
 ![Home](Screenshots/Home_page(2).png)
 
----## 📝 Register Page
+---
+## 📝 Register Page
 
 ![Register](Screenshots/Register_page.png) 
 
